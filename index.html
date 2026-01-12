@@ -1,0 +1,255 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ALTYN PARK | Яндекс.Такси Парк</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap');
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #fff;
+    color: #111;
+  }
+  header {
+    background: linear-gradient(90deg, #ffb700, #ff6600);
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  header p {
+    font-size: 1.2rem;
+    margin: 10px 0 0;
+  }
+  main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  section {
+    margin-bottom: 40px;
+  }
+  h2 {
+    color: #ff6600;
+    margin-bottom: 15px;
+  }
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  ul li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+  }
+  form {
+    background: #fff5d1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.3);
+  }
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  input[type="text"], input[type="tel"] {
+    width: 100%;padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ffb700;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+  button {
+    background: #ff6600;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background: #e65500;
+  }
+  .contacts {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+  .contacts a {
+    color: #ff6600;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer {
+    text-align: center;
+    padding: 15px 10px;
+    background: #111;
+    color: #fff;
+    font-size: 0.9rem;
+  }
+  .lang-switch {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .lang-switch button {
+    background: none;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+    padding: 8px 15px;
+    margin: 0 5px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  .lang-switch button.active,
+  .lang-switch button:hover {
+    background: #ff6600;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ALTYN PARK</h1>
+  <p id="subtitle">Работай в Яндекс.Такси с нами — выгодно и без лишних хлопот!</p>
+</header><main>
+  <div class="lang-switch">
+    <button id="ru-btn" class="active">Русский</button>
+    <button id="kz-btn">Қазақша</button>
+  </div>
+
+  <section id="advantages">
+    <h2>Преимущества / Артықшылықтары</h2>
+    <ul>
+      <li>Комиссия парка — всего <strong>2%</strong></li>
+      <li>Айына <strong>2 рет байга</strong> — бонусы для активных</li>
+      <li>Работа из любого города Казахстана / Қазақстанның кез келген қаласынан жұмыс істеу мүмкіндігі</li>
+      <li>Подключение за 15 минут, без визита в офис</li>
+    </ul>
+  </section>
+
+  <section id="form-section">
+    <h2>Оставить заявку / Өтініш қалдыру</h2>
+    <form id="application-form">
+      <label for="name" id="label-name">Имя / Аты-жөні</label>
+      <input type="text" id="name" name="name" required placeholder="Ваше имя" />
+      
+      <label for="phone" id="label-phone">Телефон / Телефон</label>
+      <input type="tel" id="phone" name="phone" required placeholder="+7 777 123 45 67" />
+      
+      <button type="submit" id="submit-btn">Отправить / Жіберу</button>
+    </form>
+  </section>
+
+  <section class="contacts">
+    <h2>Контакты / Байланыс</h2>
+    <a href="https://wa.me/77077902324" target="_blank" rel="noopener noreferrer">WhatsApp</a> |<a href="https://t.me/altýnpark" target="_blank" rel="noopener noreferrer">Telegram</a> |
+    <a href="tel:+77077902324">Позвонить / Қоңырау шалу</a>
+  </section>
+</main>
+
+<footer>
+  © ALTYN PARK, 2026
+</footer>
+
+<script>
+  const ruBtn = document.getElementById('ru-btn');
+  const kzBtn = document.getElementById('kz-btn');
+
+  const texts = {
+    ru: {
+      subtitle: 'Работай в Яндекс.Такси с нами — выгодно и без лишних хлопот!',
+      advantagesTitle: 'Преимущества / Артықшылықтары',
+      advantagesList: [
+        'Комиссия парка — всего 2%',
+        'Байга 2 раза в месяц — бонусы для активных',
+        'Работа из любого города Казахстана / Қазақстанның кез келген қаласынан жұмыс істеу мүмкіндігі',
+        'Подключение за 15 минут, без визита в офис',
+      ],
+      formTitle: 'Оставить заявку / Өтініш қалдыру',
+      labelName: 'Имя / Аты-жөні',
+      labelPhone: 'Телефон / Телефон',
+      submitBtn: 'Отправить / Жіберу',
+      contactsTitle: 'Контакты / Байланыс',
+      whatsapp: 'WhatsApp',
+      telegram: 'Telegram',
+      call: 'Позвонить / Қоңырау шалу'
+    },
+    kz: {
+      subtitle: 'Яндекс.Таксиді бізбен бірге тиімді және жеңіл жұмыс істеңіз!',
+      advantagesTitle: 'Артықшылықтары / Преимущества',
+      advantagesList: [
+        'Парктың комиссиясы — тек 2%','Айына 2 рет бәйге — белсенділерге бонус',
+        'Қазақстанның кез келген қаласынан жұмыс істеу мүмкіндігі',
+        '15 минутта қосылу, кеңсеге барудың қажеті жоқ',
+      ],
+      formTitle: 'Өтініш қалдыру / Оставить заявку',
+      labelName: 'Аты-жөні / Имя',
+      labelPhone: 'Телефон / Телефон',
+      submitBtn: 'Жіберу / Отправить',
+      contactsTitle: 'Байланыс / Контакты',
+      whatsapp: 'WhatsApp',
+      telegram: 'Telegram',
+      call: 'Қоңырау шалу / Позвонить'
+    }
+  };
+
+  function setLanguage(lang) {
+    document.getElementById('subtitle').textContent = texts[lang].subtitle;
+    document.querySelector('#advantages h2').textContent = texts[lang].advantagesTitle;
+    const ul = document.querySelector('#advantages ul');
+    ul.innerHTML = '';
+    texts[lang].advantagesList.forEach(item => {
+      const li = document.createElement('li');
+      li.textContent = item;
+      ul.appendChild(li);
+    });
+    document.querySelector('#form-section h2').textContent = texts[lang].formTitle;
+    document.getElementById('label-name').textContent = texts[lang].labelName;
+    document.getElementById('label-phone').textContent = texts[lang].labelPhone;
+    document.getElementById('submit-btn').textContent = texts[lang].submitBtn;document.querySelector('.contacts h2').textContent = texts[lang].contactsTitle;
+    const contacts = document.querySelector('.contacts');
+    contacts.querySelectorAll('a')[0].textContent = texts[lang].whatsapp;
+    contacts.querySelectorAll('a')[1].textContent = texts[lang].telegram;
+    contacts.querySelectorAll('a')[2].textContent = texts[lang].call;
+  }
+
+  ruBtn.addEventListener('click', () => {
+    setLanguage('ru');
+    ruBtn.classList.add('active');
+    kzBtn.classList.remove('active');
+  });
+
+  kzBtn.addEventListener('click', () => {
+    setLanguage('kz');
+    kzBtn.classList.add('active');
+    ruBtn.classList.remove('active');
+  });
+
+  // Инициализация по умолчанию
+  setLanguage('ru');
+
+  // Простая обработка формы
+  document.getElementById('application-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('Спасибо! Ваша заявка отправлена.');
+    e.target.reset();
+  });
+</script>
+
+</body>
+</html>
